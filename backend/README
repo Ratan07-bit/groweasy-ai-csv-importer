@@ -1,0 +1,74 @@
+# GrowEasy AI CSV Importer
+
+## Features
+
+- AI-powered CRM field extraction
+- Dynamic CSV column mapping
+- Batch AI processing
+- CSV Preview
+- Import Summary
+- Skipped Records
+- Error Handling
+- Responsive UI
+
+## Tech Stack
+
+Frontend
+- Next.js
+- React
+- Tailwind CSS
+
+Backend
+- Node.js
+- Express
+- Groq API
+- Llama 3.3 70B
+
+## Installation
+
+### Backend
+
+cd backend
+
+npm install
+
+npm run dev
+
+### Frontend
+
+cd frontend
+
+npm install
+
+npm run dev
+
+## Environment Variables
+
+GROQ_API_KEY=YOUR_KEY
+
+## Architecture
+
+CSV
+↓
+
+PapaParse
+
+↓
+
+Express API
+
+↓
+
+Validation
+
+↓
+
+Groq AI
+
+↓
+
+CRM Records
+
+↓
+
+Frontend Tables
